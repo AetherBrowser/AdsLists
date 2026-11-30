@@ -2244,7 +2244,6 @@ wss://www.*.xyz/ws^$third-party
 ||pressablecdn.com/wp-content/uploads/Site-Skin_update.gif$domain=bikebiz.com
 ||pretrackings.com^$document
 ||prewarcar.com/*-banners/
-||prfwhite.com^$document
 ||priestsuede.click^$document
 ||privatejetfinder.com/skins/partners/$third-party
 ||prmtracking.com^$document

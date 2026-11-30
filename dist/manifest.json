@@ -1,16 +1,16 @@
 {
   "files": {
     "hosts.txt": {
-      "lines": 55712,
-      "sha256": "9f50fb3dfec080c72de01482a6e475b66481ff94125441f58df1557d76ac4572"
+      "lines": 54967,
+      "sha256": "cbb3e904149ba278b787c6d1a70525ab3cb4444607dbd6e0e06b747fc0f7a73a"
     },
     "ads.txt": {
-      "lines": 2806,
-      "sha256": "fa524346c930da9f74e608a89f0c57db2486405cbc5956cde1fb622e255da0e6"
+      "lines": 2805,
+      "sha256": "cd358660a2ae50a7907fbc360af56dcf472f615c646e4ac61fb14afecca9faa2"
     },
     "privacy.txt": {
-      "lines": 8093,
-      "sha256": "b6fa2d7f28c7af919c368f5a09bad2ef655def42abba8fb4c2087ec5d66294b4"
+      "lines": 8089,
+      "sha256": "6fb9c7022d60d0028bf534da32a7e0cc952411236dd3553e4e30e2bd3618fbf0"
     },
     "exceptions.txt": {
       "lines": 1504,
@@ -21,8 +21,8 @@
     {
       "id": "easylist-adservers",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt",
-      "sha256": "b5d2a86ff1c250fed5448628a208b107b40187611faf3c9b7017b9a9210734bf",
-      "kept": 45962,
+      "sha256": "3910ee843249d4d1a8a531f29e4926cbb409846d5d9a0aff470960cc1a212c81",
+      "kept": 45216,
       "skipped": 11
     },
     {
@@ -56,8 +56,8 @@
     {
       "id": "easyprivacy-general",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_general.txt",
-      "sha256": "64c9eb63f6e142db4da99b95c1b33d743f321e92f3d0e57c7be39119927c207e",
-      "kept": 3171,
+      "sha256": "a5f0483acad56dc493ccd5590307ed4484bac29c34a43df72043609d27d893fd",
+      "kept": 3166,
       "skipped": 0
     },
     {
@@ -77,8 +77,8 @@
     {
       "id": "easyprivacy-thirdparty",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_thirdparty.txt",
-      "sha256": "4917057dae58fa5ad9d94b5a5f493d609482cb074b8a5f7e3da08ba1d14a42e4",
-      "kept": 3543,
+      "sha256": "7b71ec98acfebee27d8c8feed1c856341ed7c7611f49b09365e92734de532411",
+      "kept": 3544,
       "skipped": 1
     },
     {

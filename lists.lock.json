@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {"id": "easylist-adservers", "role": "ads", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt"},
+    {"id": "easylist-general-block", "role": "ads", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_general_block.txt"},
+    {"id": "easylist-specific-block", "role": "ads", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_specific_block.txt"},
+    {"id": "easylist-thirdparty", "role": "ads", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_thirdparty.txt"},
+    {"id": "easylist-allowlist", "role": "ads", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_allowlist.txt"},
+    {"id": "easyprivacy-general", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_general.txt"},
+    {"id": "easyprivacy-specific", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt"},
+    {"id": "easyprivacy-specific-international", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific_international.txt"},
+    {"id": "easyprivacy-thirdparty", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_thirdparty.txt"},
+    {"id": "easyprivacy-thirdparty-international", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_thirdparty_international.txt"},
+    {"id": "easyprivacy-trackingservers", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers.txt"},
+    {"id": "easyprivacy-trackingservers-general", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_general.txt"},
+    {"id": "easyprivacy-trackingservers-international", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_international.txt"},
+    {"id": "easyprivacy-trackingservers-thirdparty", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_thirdparty.txt"},
+    {"id": "easyprivacy-trackingservers-mining", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_mining.txt"},
+    {"id": "easyprivacy-allowlist", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_allowlist.txt"},
+    {"id": "easyprivacy-allowlist-international", "role": "privacy", "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_allowlist_international.txt"}
+  ]
+}

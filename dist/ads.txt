@@ -960,7 +960,6 @@ $csp=script-src 'unsafe-inline' 'unsafe-eval' https://static.filecrypt.to/js/pro
 ://www.*/player/*/a/$third-party,xmlhttprequest
 ://www.*/player/*/m/$script,third-party
 ?adl=1*&id=$script,subdocument,~third-party
-?adspot_$domain=~sponichi.co.jp
 ?advertiser_id=$domain=~ads.pinterest.com
 ?cs=*&abt=0&red=1&sm=$third-party
 ?id=3&adl=3$subdocument,~third-party
@@ -1360,7 +1359,7 @@ wss://www.*.xyz/ws^$third-party
 ||consoletarget.com/js/pp.js
 ||consultflow.click^$document
 ||content-loader.com^$document,popup
-||content.viralize.tv/display^$domain=~fr.de
+||content.viralize.tv/display^$domain=~fr.de|~merkur.de
 ||contentexchange.me/widget/$third-party
 ||convert2mp3.club/dr/
 ||coolors.co/ajax/get-ads
@@ -2058,6 +2057,7 @@ wss://www.*.xyz/ws^$third-party
 ||navigatingnautical.xyz^$document
 ||navyrecognition.com/images/stories/customer/
 ||nbastreamswatch.com/z-6229510.js
+||nekochat.cloud^$document
 ||nemosa.co.za/images/mad_ad.png
 ||nersionitsumpute.com^$document
 ||nesmaps.com/images/ads/$image

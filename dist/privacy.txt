@@ -4023,6 +4023,7 @@ _webanalytics.
 ||cdn.datamanager.co.kr/0/tcsdm.js
 ||cdn.drda.io/scripts/analytics/
 ||cdn.fonts.net/t/1.css?
+||cdn.gff.network/rum.js
 ||cdn.gov.cfigroup.com/webmon/s/source/webmon/$domain=weather.gov
 ||cdn.jp1media.com/js/v1/dmp.min.js
 ||cdn.jsdelivr.net/gh/bmhtech07/adTorch/js/collect.min.js$script,domain=propanefitness.com
@@ -4646,6 +4647,8 @@ _webanalytics.
 ||er.sanoma-sndp.fi/stats/
 ||er.sanoma-sndp.fi/v2/stats/
 ||ericdraken.com/a/$script
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||eropuru.com/plugin/tracking/
 ||error.fc2.com/blog/$image
 ||error.fc2.com/blog3/$script

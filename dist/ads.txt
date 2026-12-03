@@ -1801,6 +1801,7 @@ wss://www.*.xyz/ws^$third-party
 ||indiatimes.com/toiads_
 ||indlyment-stuador.com^$document
 ||infibeam.com/affiliate/
+||infinitybuilds.gg/s/pcyy/sdk.js
 ||infobetting.com/bookmaker/
 ||innovid.com/media/encoded/*.mp4$rewrite=abp-resource:blank-mp4,domain=ktla.com
 ||inseparalled.com^$document
@@ -2130,6 +2131,7 @@ wss://www.*.xyz/ws^$third-party
 ||onrender.com/api/ads/
 ||ooproxy.azurewebsites.net^$xmlhttprequest,domain=imasdk.googleapis.com
 ||openalternative.co^*/ads/
+||openapk.net/assets/affiliate-units.js
 ||openapk.net/include/affiliate-units.js
 ||opencart.com/application/view/image/banner/
 ||openrtb-banner.com^$document
@@ -2493,6 +2495,7 @@ wss://www.*.xyz/ws^$third-party
 ||star-history.com/assets/sponsors/
 ||stardb.gg/lootbar_v2.png
 ||startpage.com^*/afs/
+||startuphub.ai/api/ads/
 ||startuphub.ai/api/promotions
 ||static.fastpic.org^$subdocument
 ||static.ifruplink.net/static_src/mc-banner/

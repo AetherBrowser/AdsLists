@@ -60,6 +60,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
+.js?analyticsCommon=
 .js?id=GTM-
 .js?tg=$~third-party
 .n.2.1.js^$third-party
@@ -982,6 +983,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /detm-container-hdr.js
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digital-data-enrichment.min.js
 /discourse-fingerprint_
@@ -1983,6 +1985,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /pixel.modern.js
 /pixel.track
 /pixel/email/*$image
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
@@ -5202,6 +5205,7 @@ _webanalytics.
 ||html5games.com/event/
 ||httdev.it/e/c?
 ||hubspot.com/analytics/
+||hubspot.com/api/usage-logging/
 ||hubspot.com/collected-forms/$xmlhttprequest,domain=confection.io
 ||hubspot.com/cs/loader-v2.js
 ||hubspot.com/img/trackers/
@@ -6651,6 +6655,7 @@ _webanalytics.
 ||relay-prod.typeracer.com/flags/
 ||relaymedia.com/ping?$third-party
 ||remarkable.com/api/proxy/marker
+||rentecdirect.com/lib/rentec/analytics
 ||replayapp.io/collect/
 ||replit.app/tap/
 ||replyat.com/gadgetpagecounter.asp?
@@ -6723,6 +6728,7 @@ _webanalytics.
 ||run.app/events$domain=imgur.com|worldstar.com|worldstarhiphop.com
 ||run.app/events-receiver/get-web-event
 ||run.app/metrics/
+||run.app/tag.js
 ||run.app/track.js
 ||rutube.ru/counters.html?
 ||rutube.ru/dbg/player_stat?
@@ -7318,6 +7324,7 @@ _webanalytics.
 ||techtarget.com^*/GetCookiesWithCallback?
 ||techweb.com/beacon/
 ||tekoki-fuzoku-joho.com/js/ALinkPrepare_
+||telegram.org/pxl
 ||telerama.fr/*&ptag=
 ||tellerreport.com/react/pixel
 ||tellows.jp/ping.php

@@ -114,6 +114,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /?compression=*&ip=
 /?dm=*&blogid=$script
 /?essb_counter_
+/?id=GTM-
 /?l=gtmDataLayer
 /?livehit=
 /?log=experiment&
@@ -1118,6 +1119,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /ezoicanalytics.js
 /ezytrack.js
 /f.gif?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook/pixel.js
@@ -1327,6 +1329,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /google_tracker.js
 /googleana.js
 /googleanalytics.js
+/googlesitekit-events-
 /googletag.js
 /googletagmanageranalytics.js
 /googletrack.js
@@ -1466,6 +1469,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
+/iokarsten/event
 /ipdvdc.min.js
 /ips-invite.iperceptions.com/*
 /iris-t.js
@@ -1487,6 +1491,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /jquery.iframetracker-
 /jquery.trackstar.js
 /js-cdn/scstats.js
+/js-mixpanel-
 /js-responsive/minimal-analytics-$script
 /js-sdk-event.min.js
 /js/_analytics.js
@@ -1975,6 +1980,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /pix.gif?
 /pixall.min.js
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-tracker.js
 /pixel-tracking.
@@ -1991,7 +1997,6 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixelNew.js
 /pixel_V2.js
@@ -2935,6 +2940,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
 /web-vitals-analytics.js
+/web-vitals-ga4.js
 /web-vitals-with-attribution.js
 /web-vitals.iife.js
 /web/push?
@@ -3521,6 +3527,7 @@ _webanalytics.
 ||api.channel.io/*/events
 ||api.collarity.com/cws/*http
 ||api.config-security.com/first
+||api.cookiewow.com/api/v1/page_views
 ||api.dappier.com/app/widget/logwidgetevent
 ||api.deepai.org/log_stat
 ||api.doctolib.fr/nr_insert_
@@ -3693,6 +3700,7 @@ _webanalytics.
 ||assets.engoo-static.com/tracking.js
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
 ||assets.poxo.com/jet/jet.js
@@ -4392,11 +4400,13 @@ _webanalytics.
 ||d3qxef4rp70elm.cloudfront.net/m.js
 ||da-kolkoz.com/da-top/track/
 ||daiichi-kamotsu.co.jp/js/google_analytics.js
+||dailybreeze.com/script.js
 ||dailydevstatus.com/embed/script.js
 ||dailymail.co.uk/geo/
 ||dailymail.co.uk/rta2/
 ||dailymail.com/zephr/features
 ||dailymotion.com/logger/
+||dailynews.com/script.js
 ||daioncdn.net/events?
 ||dap-cn.c.hihonor.com/dap/jssdk.js
 ||dap.digitalgov.gov/Universal-Federated-Analytics-Min.js
@@ -4487,7 +4497,6 @@ _webanalytics.
 ||dingxiang-inc.com/ctu-group/constid-js/index.js
 ||dior.com/contcdc/
 ||directnews.co.uk/feedtrack/
-||directory.cookieyes.com/api/v1/ip
 ||diritalia.com^*/seosensor.js
 ||discovery.evvnt.com/prd/evvnt_discovery_plugin-latest.min.js
 ||disqus.com/api/ping
@@ -4583,6 +4592,7 @@ _webanalytics.
 ||early-birds.fr/events/
 ||early-birds.fr/tracker/
 ||easeus.com/default/js/aff_buy_tracking.js
+||eastbaytimes.com/script.js
 ||eastmoney.com/usercollect/
 ||eastmoney.com/web/prd/jump_tracker.js
 ||easydmp.net/collect_
@@ -5731,6 +5741,7 @@ _webanalytics.
 ||m1.lefile.cn/le_sdk/le-shop-track-sdk.js
 ||m365.cloud.microsoft/events
 ||m6web.fr/statsd/
+||m869.presstelegram.com/script.js
 ||ma-petite-recette.fr/visites
 ||macromill.com/imp/
 ||macys.com/tag_path/
@@ -5845,6 +5856,7 @@ _webanalytics.
 ||mercari.com/gtm/
 ||mercdn.net/assets/scripts/raphaelp
 ||mercedes-benz.com/datadog-
+||mercurynews.com/script.js
 ||merklesearch.com/merkle_track.js
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||messagebird.com/assets/fp.min.js
@@ -5921,6 +5933,7 @@ _webanalytics.
 ||movetv.com/sa-events
 ||moviepilot.de/assets/autotrack-
 ||mowplayer.com/media/statistics/
+||mozilla.org/media/js/gtm-snippet.
 ||mozilla.org/page/*/open.gif$third-party
 ||mp.weixin.qq.com/mp/appmsgreport?
 ||mp.weixin.qq.com/mp/getappmsgad?
@@ -6280,6 +6293,7 @@ _webanalytics.
 ||partners.etoro.com^$script
 ||partsgeek.com/sspgt/
 ||paruvendu.fr/*/stats/
+||pasadenastarnews.com/script.js
 ||patient.info/a31h/
 ||patreon.com/api/tracking
 ||pay4fans.com/api/analytics
@@ -6439,6 +6453,7 @@ _webanalytics.
 ||ppx.com/tracking/
 ||pravda.com.ua/counter/
 ||prescouter.com/pd.js
+||pressenterprise.com/script.js
 ||pressjack.com/analyticsProvider/getAnalytics/
 ||presspage.com/statistics/
 ||pressplay.cc/marketing/event
@@ -6640,6 +6655,7 @@ _webanalytics.
 ||redgifs.com/v2/metrics/
 ||redirect.prod.experiment.routing.cloudfront.aws.a2z.com/x.png$domain=amazon.com
 ||redirectify.app/script_tags/tracking.js
+||redlandsdailyfacts.com/script.js
 ||redtram.com/px/
 ||reebok.jp/resources/js/analysis/tracker.js
 ||reelgood.com/v3.0/checkip
@@ -6769,6 +6785,7 @@ _webanalytics.
 ||salidzini.lv^*/logo_button.gif?$third-party
 ||salvalaselva.org/plsbl/js
 ||samsung.com/us/web/internal/logger
+||sandiegouniontribune.com/script.js
 ||sankei-digital.co.jp/log?
 ||sankei.co.jp/js/analytics/
 ||sankei.co.jp/js/privacy/sando.js
@@ -6780,6 +6797,7 @@ _webanalytics.
 ||savecart.pl/d/
 ||sawpf.com/1.0.js$third-party
 ||saymedia.com/latest/tetrapak.js
+||sbsun.com/script.js
 ||sc.g-cdn.net/tracker-i/main.js
 ||sc.g-cdn.net/tracker/gsms.js
 ||scanalert.com/meter/
@@ -6875,6 +6893,7 @@ _webanalytics.
 ||sfchronicle.com/api/client-logs
 ||sfgate.com/api/client-logs
 ||sfstatic.net/build/js/basicMetricsTracking.
+||sgvtribune.com/script.js
 ||shallspark.com/athena/tracking/
 ||share-online.biz/affiliate/$third-party
 ||share.9cdn.net/share/short_cache/js/tracking/$domain=nine.com.au
@@ -7873,6 +7892,7 @@ _webanalytics.
 ||wheregoes.com/api/event
 ||whispersinthecorridors.in/public/js/analytics.js
 ||whistleout.com.au/track
+||whittierdailynews.com/script.js
 ||whooshkaa.com/identify
 ||whooshkaa.com/listen/track
 ||whoson.com/poll.gif

@@ -2148,6 +2148,7 @@ wss://www.*.xyz/ws^$third-party
 ||outbrainimg.com/transform/$media,third-party
 ||outputter.io/uploads/$subdocument
 ||ovardu.com^$document
+||overclock.net/js/california/dist/adShieldEdgeCacheABExp.
 ||ovret.com^$document
 ||ownedcore.com/forums/ocpbanners/
 ||ozbargain.com.au/js/ozbads.js

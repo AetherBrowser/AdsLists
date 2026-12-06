@@ -1018,6 +1018,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /dynaTraceMonitor?
 /dynamic.ziftsolutions.com/*
 /dynamicyield/*
+/dynatrace.js
 /e.gif?
 /e?k=*&v=$image
 /e_stat?g_id=
@@ -1141,6 +1142,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -6910,6 +6912,7 @@ _webanalytics.
 ||shavetape.cash/stat/
 ||shazam.com/services/metrics/
 ||sheego.de/ar/$third-party
+||sheets.works/api/track
 ||shemale.com/api/metrics
 ||shemsfm.net/ar/setStats/
 ||shemsfm.net/fr/setStats/

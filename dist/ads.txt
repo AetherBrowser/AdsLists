@@ -215,7 +215,6 @@ $csp=script-src 'unsafe-inline' 'unsafe-eval' https://static.filecrypt.to/js/pro
 /ads/acctid=
 /ads/banners/*$image
 /ads/cbr.js$script
-/ads/custom_ads.js$script
 /ads/footer.$~xmlhttprequest
 /ads/gam_prebid-$script
 /ads/get-ads-by-zones/?zones%

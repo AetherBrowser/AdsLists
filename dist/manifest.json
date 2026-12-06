@@ -1,16 +1,16 @@
 {
   "files": {
     "hosts.txt": {
-      "lines": 56668,
-      "sha256": "3cb615f8d9c19c6fc89c09f75162ebcd197272a6ac4c7ba06be598d8fcfae2c0"
+      "lines": 56996,
+      "sha256": "ee763e66821dfbbdfb8f0be11d405cc310d17ef4558bfe241357d382a7d1ae2e"
     },
     "ads.txt": {
-      "lines": 2809,
-      "sha256": "01f011714d695c9afc53938724a0ff1452687b2c8c570d19b2976422f1892779"
+      "lines": 2808,
+      "sha256": "174faefcbfb305272e87cbc473503659fab3ef5384c3287fbb0e923cf68c8ebd"
     },
     "privacy.txt": {
-      "lines": 8129,
-      "sha256": "760dae8b227e422461ffc8ba07e52f2380d94cbba6dd4df3ae2f2c4c0be301c4"
+      "lines": 8132,
+      "sha256": "a09b9fdefd83716ec564b0501e3ab0c6adab2c3dca743f720f11056c66730640"
     },
     "exceptions.txt": {
       "lines": 1504,
@@ -21,15 +21,15 @@
     {
       "id": "easylist-adservers",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt",
-      "sha256": "c36276933473ffa45351eb4177a4fa1f9f22da1766ab5c5bdec91c1029c83dc4",
-      "kept": 46913,
+      "sha256": "89e0cfe8fba8272b369b7421a8227052f83740b14f979b3197a403be67111e6a",
+      "kept": 47241,
       "skipped": 11
     },
     {
       "id": "easylist-general-block",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_general_block.txt",
-      "sha256": "1692f5429ec732042a49983ce99968ecba1eb2b6257b3a4cea2d041ee5ce19a0",
-      "kept": 978,
+      "sha256": "a3ea084536d912107cbb75e0887a72a4ab477def59857115ddbaffc1bed497fd",
+      "kept": 977,
       "skipped": 0
     },
     {
@@ -56,15 +56,15 @@
     {
       "id": "easyprivacy-general",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_general.txt",
-      "sha256": "b5402fb9cdc31af3ba2341ae2b6b065c040f4ddf45d756b615e930e9ae734069",
-      "kept": 3177,
+      "sha256": "a619a01d1e970e3b463d4e3e1669fb9f36e1ac3f1a4a84685329d3f3c247dec0",
+      "kept": 3179,
       "skipped": 0
     },
     {
       "id": "easyprivacy-specific",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt",
-      "sha256": "010f6f6a6147a4f4efec7fb01c9b422ec0177cee3f0b0f8778afca18fa47431e",
-      "kept": 2628,
+      "sha256": "463272ffc9ef0b107b544f97c94e7425ef36234cf4f276ed4f1e0fc592d1af05",
+      "kept": 2629,
       "skipped": 6
     },
     {

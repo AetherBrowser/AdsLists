@@ -7372,6 +7372,7 @@ _webanalytics.
 ||terrific.live/shopify-analytics-sdk.min.js
 ||tes-game.ru/stat/
 ||tetori-colorme.com/share/js/tracking.js
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||thairath.co.th/event/
 ||the-group.net/aether/

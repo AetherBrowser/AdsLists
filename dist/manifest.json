@@ -1,16 +1,16 @@
 {
   "files": {
     "hosts.txt": {
-      "lines": 57385,
-      "sha256": "664f1b9ede6d52741daa064dcb6c024a805ea7abb549cf60bc670e0ea5f45b5c"
+      "lines": 57732,
+      "sha256": "d40a755fb3a08bbe94cf7b8a89f645434d75967c227db1caa405c5049b2dd115"
     },
     "ads.txt": {
       "lines": 2809,
-      "sha256": "9eaae0025f3ee4e586344da0ea081fbaa855ca45b49508f30102eee777eeb7d8"
+      "sha256": "49950c695d23bda0d8c26fa4a8c34254a99a8b84983c54908db83d1a8916b13e"
     },
     "privacy.txt": {
       "lines": 8133,
-      "sha256": "51a1bb8baad929675f0a81fb8f2450ebd9324934bf24b0b0bd0583fa72e63926"
+      "sha256": "dbeb6d036089b3f439a5db194fb3b0fcaf06937c7a26e234f089e0d1230e6051"
     },
     "exceptions.txt": {
       "lines": 1504,
@@ -21,8 +21,8 @@
     {
       "id": "easylist-adservers",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt",
-      "sha256": "bf4964f9858d3886f640cff401da7131dd5a9a407ac02d54e4530229a7270f80",
-      "kept": 47631,
+      "sha256": "1ef5004c8829196ae855fa5439590056881b98d0a79190324077bb40a1dc465c",
+      "kept": 47974,
       "skipped": 11
     },
     {
@@ -35,15 +35,15 @@
     {
       "id": "easylist-specific-block",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_specific_block.txt",
-      "sha256": "00d46e34e40cebc330eb18e548d0cd881929a2c23d725f3fe728bf2886e09ff6",
-      "kept": 920,
+      "sha256": "d6cf2f5dc252ca3e09b8dca52411e00af4d7a0c09530bac313c13c452ca80eeb",
+      "kept": 919,
       "skipped": 5
     },
     {
       "id": "easylist-thirdparty",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_thirdparty.txt",
-      "sha256": "9abadba5b81a2521df6e8171d63b1b259e5776969c7b767ce188c71078f6cb5b",
-      "kept": 1872,
+      "sha256": "5d1b7746554401da45c7d34499fc9d22e512628c0c2468a9a0ebcba882a3387c",
+      "kept": 1875,
       "skipped": 1
     },
     {
@@ -56,15 +56,15 @@
     {
       "id": "easyprivacy-general",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_general.txt",
-      "sha256": "a619a01d1e970e3b463d4e3e1669fb9f36e1ac3f1a4a84685329d3f3c247dec0",
-      "kept": 3179,
+      "sha256": "afc2a6c73ed95e94d552d4930248ba7e2b8875d704b0b4540c0fa59bd9141390",
+      "kept": 3180,
       "skipped": 0
     },
     {
       "id": "easyprivacy-specific",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt",
-      "sha256": "463272ffc9ef0b107b544f97c94e7425ef36234cf4f276ed4f1e0fc592d1af05",
-      "kept": 2629,
+      "sha256": "21eb215a5693eb6d4731629cf862e7ca424d1f0d115b919423dfa3197b3724b3",
+      "kept": 2628,
       "skipped": 6
     },
     {
@@ -77,15 +77,15 @@
     {
       "id": "easyprivacy-thirdparty",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_thirdparty.txt",
-      "sha256": "20b00f9d6db0e8f4093297c66a4c8931735bd9f77a66671d5684dd376584a861",
-      "kept": 3557,
+      "sha256": "ab0ad2e11d587142a745773b52b0ceab2f05e8c1a6273abfe18a27a0f3d60ae7",
+      "kept": 3558,
       "skipped": 1
     },
     {
       "id": "easyprivacy-thirdparty-international",
       "url": "https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_thirdparty_international.txt",
-      "sha256": "515ddcd715b497e962bca6f1dda3943ec24ccabdbcec1bb2675f55645d91ed12",
-      "kept": 1243,
+      "sha256": "51e1ec3e7d6873b8faccbc38b7c9a3f52482171067e58c66cd39a142bccf24d2",
+      "kept": 1244,
       "skipped": 0
     },
     {

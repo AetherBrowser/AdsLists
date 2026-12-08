@@ -2351,6 +2351,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /showcounter.php
 /showhits.php?
 /shreddit/perfMetrics
+/sig/1?domain=
 /silveregg/js/cookie_lib.js
 /simple_reach.js
 /simtracker.min.js
@@ -4090,7 +4091,6 @@ _webanalytics.
 ||channelexco.com/events
 ||channelexco.com/ppx/
 ||chaport.com/api/public/v1/stats/
-||character.ai/scripts/googlefc-config.js
 ||chargebee.com/api/internal/track_info_error
 ||chartkidmatt.com/nectar_analytics
 ||chartkidmatt.com/page_view

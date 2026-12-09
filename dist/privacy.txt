@@ -4904,6 +4904,7 @@ _webanalytics.
 ||futureparty.com/nectar_analytics
 ||futureparty.com/page_view
 ||futureplc.com/push_metrics/
+||futureplc.engineering/v1/get-user-campaigns
 ||fw.tv/embed/impressions
 ||g-scale.org/scripts/EventLog.js
 ||g.cdngeek.com^$domain=edugeek.net

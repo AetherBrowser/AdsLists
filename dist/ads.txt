@@ -1009,6 +1009,7 @@ wss://www.*.xyz/ws^$third-party
 ||80.lv/api/promos?
 ||8jfbt5va3r.com^$document
 ||905trk.com^$document
+||9292.nl/assets/adServer.$rewrite=abp-resource:blank-js,domain=9292.nl
 ||a-ads.com^$document
 ||a.fsdn.com/con/js/sftheme/vendor/bizx-prebid.js$domain=sourceforge.net
 ||a.spolecznosci.net/pet?

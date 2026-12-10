@@ -128,7 +128,9 @@
 /ad-scripts--$script
 /ad-scroll.js$script
 /ad-server.$~script
+/ad-shield/e/*
 /ad-shield/e/*$script,third-party
+/ad-shiele/e/*
 /ad.cgi?$~xmlhttprequest
 /ad.css?$stylesheet
 /ad.html?$~xmlhttprequest
@@ -1284,10 +1286,9 @@ wss://www.*.xyz/ws^$third-party
 ||cdn.neighbourly.co.nz/widget/$subdocument
 ||cdn.shopify.com^*/assets/spreadrwidget.js$domain=jolinne.com
 ||cdn.speakup.ai/cookie-sync.js
-||cdn.statically.io/gh/ad-shield/
 ||cdn.thejournal.ie/media/hpto/$image
 ||cdn.vaughnsoft.net/abvs/
-||cdn.viously.com/js/sdk/boot.js
+||cdn.viously.com/js/sdk/boot.js$domain=~aufeminin.com|~futura-sciences.com|~gamekult.com|~gbnews.com|~jeanmarcmorandini.com|~lesnumeriques.com|~marmiton.org|~melty.fr|~nextplz.fr|~the-race.com
 ||cdn.yeahwebimobi.fun/r6.png
 ||cdn4.life/media/
 ||cdn77.org^$domain=pricebefore.com

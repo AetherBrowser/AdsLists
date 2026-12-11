@@ -3541,6 +3541,7 @@ _webanalytics.
 ||api.firecrown.com/v1/events
 ||api.gist.ai/v1/analytics/track
 ||api.gleap.io/sessions/ping
+||api.growi.io/api/v1/visits
 ||api.headliner.link/api/v1/b/receive
 ||api.heikeji.me/api/logs/check
 ||api.helloextend.com/mintsight

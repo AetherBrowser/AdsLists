@@ -2011,6 +2011,7 @@ wss://www.*.xyz/ws^$third-party
 ||mgid.com^$document
 ||michel8899.github.io/test/$media
 ||mictests.com/myshowroom/view.php$subdocument
+||minecraftskins.com/s/adag/
 ||mistysteel.co^$document
 ||mmin.io/embed/
 ||mmoplayerz.com^$document
@@ -2721,6 +2722,7 @@ wss://www.*.xyz/ws^$third-party
 ||vuukle.com/ads/
 ||w0we.com^$document
 ||w3schools.com/lib/sparteo.css
+||warthunder.com/*&utm_id=$document
 ||washingtonpost.com/wp-stat/ad/zeus/wp-ad.min.js
 ||wbidder.online^$document
 ||wbidder3.com^$document

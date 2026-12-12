@@ -1718,6 +1718,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /metatraffic/track.asp?
 /metric/?mid=
 /metric/?wid=
+/metric/collector|
 /metrica/sp.js
 /metricool.js
 /metrics-backend/*
@@ -2260,8 +2261,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 /screencount?vcid=
 /scribd_events?
 /script.outbound-links.js
-/script.outbound-links.pageview-props.js
-/script.outbound-links.pageview-props.revenue.js
+/script.outbound-links.pageview-props.
 /script.tagged-events.js
 /script/pixel.js
 /scriptAnalytics.js
@@ -5804,6 +5804,7 @@ _webanalytics.
 ||matalan.co.uk/track
 ||matas.dk/internal/Tracking/
 ||materiel.net/r/$image
+||matomeantena.com^$ping
 ||matt.mercadolibre.
 ||maven.io/api/userEvent/
 ||mavencoalition.io/collect
@@ -6301,6 +6302,7 @@ _webanalytics.
 ||pasadenastarnews.com/script.js
 ||patient.info/a31h/
 ||patreon.com/api/tracking
+||pay.yandex.ru/web/cl/click
 ||pay4fans.com/api/analytics
 ||payments-amazon.com^*/analytics.js
 ||paypal.com/credit-presentment/glog?
